@@ -1,0 +1,290 @@
+{
+ "pack": {
+  "symbol": "KOTAKBANK.NS",
+  "as_of": "2026-11-27",
+  "items": {
+   "snap.last_row_date": {
+    "id": "snap.last_row_date",
+    "value": "2026-11-27",
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "Latest trading row used"
+   },
+   "snap.open": {
+    "id": "snap.open",
+    "value": 506.0,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "Open"
+   },
+   "snap.high": {
+    "id": "snap.high",
+    "value": 508.7,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "High"
+   },
+   "snap.low": {
+    "id": "snap.low",
+    "value": 499.8,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "Low"
+   },
+   "snap.close": {
+    "id": "snap.close",
+    "value": 500.0,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "Close"
+   },
+   "snap.volume": {
+    "id": "snap.volume",
+    "value": 10623892.0,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "Volume"
+   },
+   "ind.close_10_ema": {
+    "id": "ind.close_10_ema",
+    "value": 499.609,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "close_10_ema"
+   },
+   "ind.close_50_sma": {
+    "id": "ind.close_50_sma",
+    "value": 450.4,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "close_50_sma"
+   },
+   "ind.close_200_sma": {
+    "id": "ind.close_200_sma",
+    "value": 406.5,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "close_200_sma"
+   },
+   "ind.rsi": {
+    "id": "ind.rsi",
+    "value": 63.1419,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "rsi"
+   },
+   "ind.boll": {
+    "id": "ind.boll",
+    "value": 486.153,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "boll"
+   },
+   "ind.boll_ub": {
+    "id": "ind.boll_ub",
+    "value": 522.899,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "boll_ub"
+   },
+   "ind.boll_lb": {
+    "id": "ind.boll_lb",
+    "value": 449.406,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "boll_lb"
+   },
+   "ind.macd": {
+    "id": "ind.macd",
+    "value": 17.0484,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "macd"
+   },
+   "ind.macds": {
+    "id": "ind.macds",
+    "value": 16.9308,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "macds"
+   },
+   "ind.macdh": {
+    "id": "ind.macdh",
+    "value": 0.117608,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "macdh"
+   },
+   "ind.atr": {
+    "id": "ind.atr",
+    "value": 10.9198,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "field": "atr"
+   },
+   "drv.sma50_minus_sma200": {
+    "id": "drv.sma50_minus_sma200",
+    "value": 43.9,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "formula": "ind.close_50_sma - ind.close_200_sma"
+   },
+   "drv.close_vs_sma200_pct": {
+    "id": "drv.close_vs_sma200_pct",
+    "value": 23.0012,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "formula": "(snap.close / ind.close_200_sma - 1) * 100",
+    "unit": "%"
+   },
+   "drv.close_vs_sma50_pct": {
+    "id": "drv.close_vs_sma50_pct",
+    "value": 11.0124,
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "formula": "(snap.close / ind.close_50_sma - 1) * 100",
+    "unit": "%"
+   },
+   "drv.rsi_zone": {
+    "id": "drv.rsi_zone",
+    "value": "neutral(30-70)",
+    "source_sha256": "19324a36f0542c908e867335774db202b70fff4c8a1d1246a29ea8f4b0b6ba00",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T18:55:40.000297+00:00",
+    "formula": "ind.rsi thresholds 30/70"
+   },
+   "bar.close": {
+    "id": "bar.close",
+    "value": 500.0,
+    "source_sha256": "198155693b102385e7eaa3849cbe7358919e9a57f746994b4c30ecbffc47e627",
+    "source_method": "saved_bars",
+    "fetched_utc": "2026-11-28T15:34:14.358769+00:00",
+    "formula": "last saved close"
+   },
+   "bar.sma_50": {
+    "id": "bar.sma_50",
+    "value": 450.4,
+    "source_sha256": "198155693b102385e7eaa3849cbe7358919e9a57f746994b4c30ecbffc47e627",
+    "source_method": "saved_bars",
+    "fetched_utc": "2026-11-28T15:34:14.358769+00:00",
+    "formula": "mean of last 50 saved closes"
+   },
+   "bar.sma_200": {
+    "id": "bar.sma_200",
+    "value": 406.8655,
+    "source_sha256": "198155693b102385e7eaa3849cbe7358919e9a57f746994b4c30ecbffc47e627",
+    "source_method": "saved_bars",
+    "fetched_utc": "2026-11-28T15:34:14.358769+00:00",
+    "formula": "mean of last 200 saved closes"
+   },
+   "bar.rsi_14": {
+    "id": "bar.rsi_14",
+    "value": 63.1415,
+    "source_sha256": "198155693b102385e7eaa3849cbe7358919e9a57f746994b4c30ecbffc47e627",
+    "source_method": "saved_bars",
+    "fetched_utc": "2026-11-28T15:34:14.358769+00:00",
+    "formula": "v1.indicators.rsi_wilder(saved closes, 14)"
+   },
+   "news.1": {
+    "id": "news.1",
+    "value": {
+     "title": "European Stock Indexes Rise as Tech Rally Extends (source: The Wall Street Journal)",
+     "publisher": "The Wall Street Journal",
+     "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-4-led-by-banks-trading-houses-7e23720e?siteid=yhoof2&yptr=yahoo",
+     "mentions_company": false
+    },
+    "source_sha256": "ebb87293881ff29028d2bd0b93bdec097bfe0da2e100031f7c633c7a25727b5d",
+    "source_method": "get_news",
+    "fetched_utc": "2026-11-28T18:55:39.976734+00:00",
+    "field": "article"
+   },
+   "news.2": {
+    "id": "news.2",
+    "value": {
+     "title": "CORPWATCH: India clears SBI Mutual Fund for near-10% South Indian Bank stake (source: IntelliNews)",
+     "publisher": "IntelliNews",
+     "url": "http://www.intellinews.com/corpwatch-india-clears-sbi-mutual-fund-for-near-10-south-indian-bank-stake-488374/",
+     "mentions_company": false
+    },
+    "source_sha256": "ebb87293881ff29028d2bd0b93bdec097bfe0da2e100031f7c633c7a25727b5d",
+    "source_method": "get_news",
+    "fetched_utc": "2026-11-28T18:55:39.976734+00:00",
+    "field": "article"
+   }
+  },
+  "missing": {
+   "fundamentals": "vendor withheld point-in-time fundamentals (supervisor outcome UNAVAILABLE)",
+   "news_company_specific": "no article names the company",
+   "get_macro_indicators": "not provided in V1",
+   "get_prediction_markets": "not provided in V1",
+   "social_sentiment": "no feed"
+  },
+  "sha256": "49e493713b053c099f50acc112c297e959930ca0509356c287e9157eba4589a5"
+ },
+ "lineage": {
+  "bridge": "stance_bridge@v1",
+  "research_id": "daily-2026-11-27:KOTAKBANK.NS",
+  "rating": "Underweight",
+  "pack_sha256": "49e493713b053c099f50acc112c297e959930ca0509356c287e9157eba4589a5",
+  "model_output": {
+   "stance": "neutral",
+   "refs": [
+    {
+     "section": "market_report",
+     "quote": "KOTAKBANK.NS is in a **strong structural uptrend** but currently experiencing a **healthy consolidation/pullback** from recent highs."
+    },
+    {
+     "section": "final_trade_decision",
+     "quote": "Technically, the MACD histogram collapsed from 2.93 to 0.12 in ten sessions while price made a higher high (515.80) \u2014 classic bearish divergence."
+    }
+   ],
+   "assertions": [],
+   "note": "Report contradicts: market_report sees strong uptrend; final_trade_decision sees bearish divergence/distribution. No clear directional consensus."
+  },
+  "decision": {
+   "stance": "neutral",
+   "template": "ABSTAIN",
+   "refs": [
+    {
+     "section": "market_report",
+     "quote": "KOTAKBANK.NS is in a **strong structural uptrend** but currently experiencing a **healthy consolidation/pullback** from recent highs."
+    },
+    {
+     "section": "final_trade_decision",
+     "quote": "Technically, the MACD histogram collapsed from 2.93 to 0.12 in ten sessions while price made a higher high (515.80) \u2014 classic bearish divergence."
+    }
+   ],
+   "facts": []
+  },
+  "reasons": [],
+  "pack_missing": {
+   "fundamentals": "vendor withheld point-in-time fundamentals (supervisor outcome UNAVAILABLE)",
+   "news_company_specific": "no article names the company",
+   "get_macro_indicators": "not provided in V1",
+   "get_prediction_markets": "not provided in V1",
+   "social_sentiment": "no feed"
+  },
+  "report_path": "v1_runs/replay_cycle_out_2026-11-27/replay_inputs/research/research_KOTAKBANK.NS_2026-11-27.json",
+  "limits": "verbatim quote + true assertions do not prove the conclusion follows; no semantic validation claimed"
+ }
+}

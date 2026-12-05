@@ -1,0 +1,56 @@
+{
+ "symbol": "KOTAKBANK.NS",
+ "cutoff_utc": "2026-11-28T18:55:39.525805+00:00",
+ "as_of": "2026-11-28",
+ "research_status": "CLAIMS_UNSUPPORTED",
+ "recommendation": "Underweight",
+ "missing_sources": [],
+ "unsupported_numbers": {
+  "market_report": [
+   "10.4",
+   "10.8",
+   "13.85",
+   "15.1",
+   "18.9",
+   "21.84",
+   "22.9",
+   "22.90",
+   "32.76",
+   "5.50",
+   "50.59",
+   "515",
+   "520.00",
+   "530"
+  ],
+  "fundamentals_report": [
+   "500247"
+  ],
+  "news_report": [
+   "1700",
+   "1720",
+   "1750",
+   "1800",
+   "1850",
+   "48500",
+   "49200",
+   "50000",
+   "6.25",
+   "84.50"
+  ]
+ },
+ "price_flags": [
+  "news_report: 12 price-like numbers far outside verified recent range 430-516 (e.g. ['48,500', '50,000', '49,200'])",
+  "investment_plan: 5 price-like numbers far outside verified recent range 430-516 (e.g. ['32,000', '1700', '1650'])",
+  "final_trade_decision: 3 price-like numbers far outside verified recent range 430-516 (e.g. ['1700', '1650', '32,000'])"
+ ],
+ "tokens": 182063,
+ "error": null,
+ "report_path": "v1_runs/research_only_KOTAKBANK.NS_2026-11-28/research/research_KOTAKBANK.NS_2026-11-28.json",
+ "proposal": {
+  "template": "ABSTAIN",
+  "rationale": "[stance_bridge@v1 pack ce7395d2660b] report stance neutral maps to no long-only template",
+  "source_research": "daily-2026-11-28:KOTAKBANK.NS"
+ },
+ "actionable": false,
+ "note": "research-only; numeric overlap is not claim validation; needs human review of grounding before any use"
+}

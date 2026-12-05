@@ -1,0 +1,224 @@
+{
+ "records": {
+  "BSE.NS": {
+   "status": "CLAIMS_UNSUPPORTED",
+   "recommendation": "Underweight",
+   "report_path": "replay_inputs/research/BSE.NS/research_BSE.NS_2026-11-27.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "provider": "nvidia",
+   "started_utc": "2026-11-28T19:37:50.620373+00:00",
+   "finished_utc": "2026-11-28T19:48:43.927084+00:00",
+   "latency_s": 653.306711,
+   "tokens": 216591,
+   "missing_sources": [],
+   "evidence_refs": [
+    "replay_inputs/research/BSE.NS/research_BSE.NS_2026-11-27.json"
+   ],
+   "prompt_config_version": "ta+sandbox-v1",
+   "original_report_path": "v1_runs/forward/2026-11-27/dryrun_20261128T193749Z/out/research/research_BSE.NS_2026-11-27.json"
+  },
+  "ICICIBANK.NS": {
+   "status": "CLAIMS_UNSUPPORTED",
+   "recommendation": "Underweight",
+   "report_path": "replay_inputs/research/ICICIBANK.NS/research_ICICIBANK.NS_2026-11-27.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "provider": "nvidia",
+   "started_utc": "2026-11-28T19:57:15.374497+00:00",
+   "finished_utc": "2026-11-28T20:06:35.843954+00:00",
+   "latency_s": 560.469457,
+   "tokens": 145416,
+   "missing_sources": [],
+   "evidence_refs": [
+    "replay_inputs/research/ICICIBANK.NS/research_ICICIBANK.NS_2026-11-27.json"
+   ],
+   "prompt_config_version": "ta+sandbox-v1",
+   "original_report_path": "v1_runs/forward/2026-11-27/dryrun_20261128T195714Z/out/research/research_ICICIBANK.NS_2026-11-27.json"
+  },
+  "KOTAKBANK.NS": {
+   "status": "CLAIMS_UNSUPPORTED",
+   "recommendation": "Hold",
+   "report_path": "replay_inputs/research/KOTAKBANK.NS/research_KOTAKBANK.NS_2026-11-27.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "provider": "nvidia",
+   "started_utc": "2026-11-28T20:25:23.025043+00:00",
+   "finished_utc": "2026-11-28T20:35:18.622399+00:00",
+   "latency_s": 595.597356,
+   "tokens": 238327,
+   "missing_sources": [],
+   "evidence_refs": [
+    "replay_inputs/research/KOTAKBANK.NS/research_KOTAKBANK.NS_2026-11-27.json"
+   ],
+   "prompt_config_version": "ta+sandbox-v1",
+   "original_report_path": "v1_runs/forward/2026-11-27/dryrun_20261128T202522Z/out/research/research_KOTAKBANK.NS_2026-11-27.json"
+  },
+  "BHARTIARTL.NS": {
+   "status": "CLAIMS_UNSUPPORTED",
+   "recommendation": "Underweight",
+   "report_path": "replay_inputs/research/BHARTIARTL.NS/research_BHARTIARTL.NS_2026-11-27.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "provider": "nvidia",
+   "started_utc": "2026-11-28T20:35:35.364637+00:00",
+   "finished_utc": "2026-11-28T20:43:25.227868+00:00",
+   "latency_s": 469.863231,
+   "tokens": 476225,
+   "missing_sources": [],
+   "evidence_refs": [
+    "replay_inputs/research/BHARTIARTL.NS/research_BHARTIARTL.NS_2026-11-27.json"
+   ],
+   "prompt_config_version": "ta+sandbox-v1",
+   "original_report_path": "v1_runs/forward/2026-11-27/dryrun_20261128T202522Z/out/research/research_BHARTIARTL.NS_2026-11-27.json"
+  },
+  "ETERNAL.NS": {
+   "status": "CLAIMS_UNSUPPORTED",
+   "recommendation": "Underweight",
+   "report_path": "replay_inputs/research/ETERNAL.NS/research_ETERNAL.NS_2026-11-27.json",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "provider": "nvidia",
+   "started_utc": "2026-11-28T20:46:43.132532+00:00",
+   "finished_utc": "2026-11-28T20:52:22.397375+00:00",
+   "latency_s": 339.264843,
+   "tokens": 92038,
+   "missing_sources": [],
+   "evidence_refs": [
+    "replay_inputs/research/ETERNAL.NS/research_ETERNAL.NS_2026-11-27.json"
+   ],
+   "prompt_config_version": "ta+sandbox-v1",
+   "original_report_path": "v1_runs/forward/2026-11-27/dryrun_20261128T204642Z/out/research/research_ETERNAL.NS_2026-11-27.json"
+  }
+ },
+ "model_outputs": {
+  "BSE.NS": {
+   "stance": "bullish_trend",
+   "refs": [
+    {
+     "section": "market_report",
+     "quote": "BSE.NS is in a strong, volume-confirmed uptrend across all timeframes"
+    },
+    {
+     "section": "market_report",
+     "quote": "Golden Cross Confirmed: The 50 SMA crossed above the 200 SMA in early November (Nov 3: 50 SMA 3,310.5 vs 200 SMA 3,372.3 \u2192 Nov 27: 50 SMA 3,473.3 vs 200 SMA 3,457.7). This is a strategic bullish confirmation for intermediate-to-long-term holders."
+    },
+    {
+     "section": "final_trade_decision",
+     "quote": "The debate centers on whether BSE.NS's mature uptrend (Golden Cross confirmed Nov 3, higher highs/lows since Oct, price above all MAs) has exhausted itself."
+    }
+   ],
+   "assertions": [
+    {
+     "field": "bar.sma_50",
+     "op": ">",
+     "other": "bar.sma_200"
+    },
+    {
+     "field": "bar.close",
+     "op": ">",
+     "other": "bar.sma_200"
+    }
+   ],
+   "note": "Report confirms uptrend with Golden Cross and price above all MAs, but notes momentum deceleration; recommends hedged pair trade."
+  },
+  "ICICIBANK.NS": {
+   "stance": "bullish_trend",
+   "refs": [
+    {
+     "section": "market_report",
+     "quote": "The primary uptrend remains intact: price trades 11.5 % above the rising 50-day SMA (1,429.71) and 16.8 % above the 200-day SMA (1,364.01)."
+    },
+    {
+     "section": "final_trade_decision",
+     "quote": "the still-intact primary uptrend (price > 50 SMA > 200 SMA, golden cross in place)."
+    },
+    {
+     "section": "investment_plan",
+     "quote": "The uptrend remains intact (price > 50 SMA > 200 SMA), so a full Sell (exit) is premature."
+    }
+   ],
+   "assertions": [
+    {
+     "field": "bar.sma_50",
+     "op": ">",
+     "other": "bar.sma_200"
+    },
+    {
+     "field": "bar.close",
+     "op": ">",
+     "other": "bar.sma_200"
+    }
+   ],
+   "note": "Technical uptrend intact with price above both SMAs; MACD bearish crossover and fundamental vacuum warrant caution."
+  },
+  "KOTAKBANK.NS": {
+   "stance": "bullish_trend",
+   "refs": [
+    {
+     "section": "market_report",
+     "quote": "Golden Cross (50 > 200 since ~Sep) | Strategic bull trend intact"
+    },
+    {
+     "section": "final_trade_decision",
+     "quote": "the golden cross is intact"
+    }
+   ],
+   "assertions": [
+    {
+     "field": "bar.sma_50",
+     "op": ">",
+     "other": "bar.sma_200"
+    }
+   ],
+   "note": "Technical report confirms mature bull trend with golden cross intact; price above both SMAs, though MACD histogram shows bearish divergence."
+  },
+  "BHARTIARTL.NS": {
+   "stance": "bullish_trend",
+   "refs": [
+    {
+     "section": "market_report",
+     "quote": "BHARTIARTL.NS is in a structurally bullish medium-term uptrend experiencing a healthy near-term correction"
+    },
+    {
+     "section": "market_report",
+     "quote": "Price > 50 SMA > 200 SMA (classic uptrend stack)"
+    },
+    {
+     "section": "final_trade_decision",
+     "quote": "the uptrend stack (price > 50 SMA > 200 SMA) remains intact with the 50 SMA rising ~2.7 pts/day"
+    }
+   ],
+   "assertions": [
+    {
+     "field": "bar.sma_50",
+     "op": ">",
+     "other": "bar.sma_200"
+    },
+    {
+     "field": "bar.close",
+     "op": ">",
+     "other": "bar.sma_200"
+    }
+   ],
+   "note": "Report confirms medium-term uptrend with price above both SMAs; near-term pullback but structure intact."
+  },
+  "ETERNAL.NS": {
+   "stance": "bullish_trend",
+   "refs": [
+    {
+     "section": "market_report",
+     "quote": "The primary trend remains bullish (price > 50 SMA > 200 SMA)"
+    }
+   ],
+   "assertions": [
+    {
+     "field": "bar.sma_50",
+     "op": ">",
+     "other": "bar.sma_200"
+    },
+    {
+     "field": "bar.close",
+     "op": ">",
+     "other": "bar.sma_200"
+    }
+   ],
+   "note": "Long-term uptrend intact with price above both SMAs; short-term momentum fading."
+  }
+ }
+}

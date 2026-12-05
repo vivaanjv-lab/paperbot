@@ -1,0 +1,166 @@
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 6.779s
+
+OK
+............................
+----------------------------------------------------------------------
+Ran 28 tests in 1.476s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 2.005s
+
+OK
+............
+----------------------------------------------------------------------
+Ran 12 tests in 1.239s
+
+OK
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.852s
+
+OK
+
+BASE daily {'X0.NS': 76, 'X2.NS': 38, 'X3.NS': 59} 26665.42 [('2.NS:BUY', 'ACCEPT'), ('3.NS:BUY', 'ACCEPT'), ('0.NS:BUY', 'ACCEPT'), ('1.NS:BUY', 'REJECT')] | eval {'X2.NS': 38, 'X3.NS': 59, 'X0.NS': 76} 26665.42 [('1.NS:BUY', 'risk'), ('1.NS:BUY', 'risk')]
+
+GAP daily {'X2.NS': 38, 'X3.NS': 59} 51035.46 {'2026-03-16:X0.NS:BUY': 'REJECTED', '2026-03-16:X2.NS:BUY': 'FILLED', '2026-03-16:X3.NS:BUY': 'FILLED'} | eval {'X2.NS': 38, 'X3.NS': 59} 51035.46 [('1.NS:BUY', 'risk'), ('1.NS:BUY', 'risk'), ('0.NS:BUY', 'fill_risk')]
+
+SPLIT daily {'X0.NS': 76, 'X3.NS': 59} 51035.46 {'2026-03-16:X0.NS:BUY': 'FILLED', '2026-03-16:X2.NS:BUY': 'REJECTED', '2026-03-16:X3.NS:BUY': 'FILLED'} | eval {'X3.NS': 59, 'X0.NS': 76} 51035.46
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.134s
+
+OK
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.439s
+
+OK
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.009s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+OK
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.011s
+
+OK
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.495s
+
+OK
+........................................
+----------------------------------------------------------------------
+Ran 40 tests in 3.626s
+
+OK
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 1.619s
+
+OK
+StockTwits fetch failed for RELIANCE.NS: <urlopen error network blocked>
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · RELIANCE.NS: <urlopen error network blocked>
+Sentiment Analyst: structured-output invocation failed (structured output returned no parsed result); retrying once as free text
+CAPPED 5 5 ERROR
+.StockTwits fetch failed for RELIANCE.NS: <urlopen error network blocked>
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · RELIANCE.NS: <urlopen error network blocked>
+Sentiment Analyst: structured-output invocation failed (structured output returned no parsed result); retrying once as free text
+Research Manager: structured-output invocation failed (structured output returned no parsed result); retrying once as free text
+Trader: structured-output invocation failed (structured output returned no parsed result); retrying once as free text
+Portfolio Manager: structured-output invocation failed (structured output returned no parsed result); retrying once as free text
+UNCAPPED_REQUESTS 16
+.StockTwits fetch failed for RELIANCE.NS: <urlopen error network blocked>
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · RELIANCE.NS: <urlopen error network blocked>
+Sentiment Analyst: structured-output invocation failed (structured output returned no parsed result); retrying once as free text
+Research Manager: structured-output invocation failed (structured output returned no parsed result); retrying once as free text
+Trader: structured-output invocation failed (structured output returned no parsed result); retrying once as free text
+Portfolio Manager: structured-output invocation failed (structured output returned no parsed result); retrying once as free text
+.StockTwits fetch failed for RELIANCE.NS: <urlopen error network blocked>
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · RELIANCE.NS: <urlopen error network blocked>
+Sentiment Analyst: structured-output invocation failed (Error code: 500 - boom); retrying once as free text
+.StockTwits fetch failed for RELIANCE.NS: <urlopen error network blocked>
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · RELIANCE.NS: <urlopen error network blocked>
+Sentiment Analyst: structured-output invocation failed (structured output returned no parsed result); retrying once as free text
+.
+----------------------------------------------------------------------
+Ran 5 tests in 1.940s
+
+OK
+...........................Error in H.on_chat_model_start callback: BudgetRefused('request budget exhausted (3+1 > 3)')
+.Error in H.on_chat_model_start callback: BudgetRefused('token budget would be exceeded: used/reserved 516 + worst case 258 > 700')
+..........
+----------------------------------------------------------------------
+Ran 38 tests in 1.410s
+
+OK
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.038s
+
+OK
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.391s
+
+OK
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.537s
+
+OK
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 42.311s
+
+OK
+...............................
+----------------------------------------------------------------------
+Ran 31 tests in 0.067s
+
+OK
+.................
+----------------------------------------------------------------------
+Ran 17 tests in 1.610s
+
+OK
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.209s
+
+OK
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.460s
+
+OK
+............
+----------------------------------------------------------------------
+Ran 12 tests in 0.009s
+
+OK
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.029s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 6.128s
+
+OK

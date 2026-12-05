@@ -1,0 +1,156 @@
+{
+ "label": "REPLAY of persisted stages (no LLM, no network) on app_dur code; NOT the observed live final state. Live run used old code hash 3472a5dbd42329c5.",
+ "tables": {
+  "runs": 1,
+  "research_runs": 5,
+  "strategy_proposals": 5,
+  "llm_calls": 10,
+  "risk_decisions": 0,
+  "portfolio_actions": 0,
+  "positions": 0,
+  "orders": 0,
+  "run_reports": 1
+ },
+ "runs": [
+  [
+   "daily-2026-11-27",
+   "DONE"
+  ]
+ ],
+ "proposals": [
+  {
+   "symbol": "BSE.NS",
+   "replay_valid": 1,
+   "replay_action": "ABSTAIN",
+   "live_recorded": [
+    1,
+    "ABSTAIN"
+   ],
+   "match_live": true,
+   "cohort": null,
+   "last_bar": "2026-11-27",
+   "close": 3945.0,
+   "sma50": 3473.32,
+   "sma200": 3462.41,
+   "research_source_availability": {
+    "market": "OK",
+    "news": "UNAVAILABLE",
+    "fundamentals": "UNAVAILABLE",
+    "social_sentiment": "UNAVAILABLE"
+   },
+   "research_evidence_states": {
+    "fundamentals_report": "AVAILABLE",
+    "news_report": "AVAILABLE",
+    "sentiment_report": "AVAILABLE"
+   },
+   "research_decision": "Underweight"
+  },
+  {
+   "symbol": "ICICIBANK.NS",
+   "replay_valid": 1,
+   "replay_action": "ABSTAIN",
+   "live_recorded": [
+    1,
+    "ABSTAIN"
+   ],
+   "match_live": true,
+   "cohort": null,
+   "last_bar": "2026-11-27",
+   "close": 1593.4,
+   "sma50": 1429.71,
+   "sma200": 1370.7,
+   "research_source_availability": {
+    "market": "OK",
+    "news": "UNAVAILABLE",
+    "fundamentals": "UNAVAILABLE",
+    "social_sentiment": "UNAVAILABLE"
+   },
+   "research_evidence_states": {
+    "fundamentals_report": "AVAILABLE",
+    "news_report": "AVAILABLE",
+    "sentiment_report": "AVAILABLE"
+   },
+   "research_decision": "Underweight"
+  },
+  {
+   "symbol": "KOTAKBANK.NS",
+   "replay_valid": 1,
+   "replay_action": "PROPOSE",
+   "live_recorded": [
+    1,
+    "PROPOSE"
+   ],
+   "match_live": true,
+   "cohort": "sma_crossover@v1:76fbe958ff",
+   "last_bar": "2026-11-27",
+   "close": 500.0,
+   "sma50": 450.4,
+   "sma200": 406.87,
+   "entry_on_last_bar": false,
+   "last_entry_signal_date": "2026-09-22",
+   "research_source_availability": {
+    "market": "OK",
+    "news": "UNAVAILABLE",
+    "fundamentals": "UNAVAILABLE",
+    "social_sentiment": "UNAVAILABLE"
+   },
+   "research_evidence_states": {
+    "fundamentals_report": "AVAILABLE",
+    "news_report": "AVAILABLE",
+    "sentiment_report": "AVAILABLE"
+   },
+   "research_decision": "Hold"
+  },
+  {
+   "symbol": "BHARTIARTL.NS",
+   "replay_valid": 1,
+   "replay_action": "ABSTAIN",
+   "live_recorded": [
+    1,
+    "ABSTAIN"
+   ],
+   "match_live": true,
+   "cohort": null,
+   "last_bar": "2026-11-27",
+   "close": 2067.9,
+   "sma50": 1936.6,
+   "sma200": 1898.11,
+   "research_source_availability": {
+    "market": "OK",
+    "news": "UNAVAILABLE",
+    "fundamentals": "UNAVAILABLE",
+    "social_sentiment": "UNAVAILABLE"
+   },
+   "research_evidence_states": {
+    "fundamentals_report": "AVAILABLE",
+    "news_report": "AVAILABLE",
+    "sentiment_report": "AVAILABLE"
+   },
+   "research_decision": "Underweight"
+  },
+  {
+   "symbol": "ETERNAL.NS",
+   "replay_valid": 1,
+   "replay_action": "ABSTAIN",
+   "live_recorded": null,
+   "match_live": "no live row (ETERNAL proposal row was not captured)",
+   "cohort": null,
+   "last_bar": "2026-11-27",
+   "close": 363.0,
+   "sma50": 338.62,
+   "sma200": 287.99,
+   "research_source_availability": {
+    "market": "OK",
+    "news": "UNAVAILABLE",
+    "fundamentals": "UNAVAILABLE",
+    "social_sentiment": "UNAVAILABLE"
+   },
+   "research_evidence_states": {
+    "fundamentals_report": "AVAILABLE",
+    "news_report": "AVAILABLE",
+    "sentiment_report": "AVAILABLE"
+   },
+   "research_decision": "Underweight"
+  }
+ ]
+}

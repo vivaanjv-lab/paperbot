@@ -1,0 +1,267 @@
+{
+ "pack": {
+  "symbol": "BHARTIARTL.NS",
+  "as_of": "2026-11-27",
+  "items": {
+   "snap.last_row_date": {
+    "id": "snap.last_row_date",
+    "value": "2026-11-27",
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "Latest trading row used"
+   },
+   "snap.open": {
+    "id": "snap.open",
+    "value": 2089.0,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "Open"
+   },
+   "snap.high": {
+    "id": "snap.high",
+    "value": 2102.5,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "High"
+   },
+   "snap.low": {
+    "id": "snap.low",
+    "value": 2056.5,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "Low"
+   },
+   "snap.close": {
+    "id": "snap.close",
+    "value": 2067.9,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "Close"
+   },
+   "snap.volume": {
+    "id": "snap.volume",
+    "value": 3626984.0,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "Volume"
+   },
+   "ind.close_10_ema": {
+    "id": "ind.close_10_ema",
+    "value": 2106.37,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "close_10_ema"
+   },
+   "ind.close_50_sma": {
+    "id": "ind.close_50_sma",
+    "value": 1936.6,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "close_50_sma"
+   },
+   "ind.close_200_sma": {
+    "id": "ind.close_200_sma",
+    "value": 1884.81,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "close_200_sma"
+   },
+   "ind.rsi": {
+    "id": "ind.rsi",
+    "value": 53.3212,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "rsi"
+   },
+   "ind.boll": {
+    "id": "ind.boll",
+    "value": 2088.07,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "boll"
+   },
+   "ind.boll_ub": {
+    "id": "ind.boll_ub",
+    "value": 2197.55,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "boll_ub"
+   },
+   "ind.boll_lb": {
+    "id": "ind.boll_lb",
+    "value": 1978.59,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "boll_lb"
+   },
+   "ind.macd": {
+    "id": "ind.macd",
+    "value": 50.67,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "macd"
+   },
+   "ind.macds": {
+    "id": "ind.macds",
+    "value": 61.7019,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "macds"
+   },
+   "ind.macdh": {
+    "id": "ind.macdh",
+    "value": -11.0319,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "macdh"
+   },
+   "ind.atr": {
+    "id": "ind.atr",
+    "value": 44.1787,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "field": "atr"
+   },
+   "drv.sma50_minus_sma200": {
+    "id": "drv.sma50_minus_sma200",
+    "value": 51.79,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "formula": "ind.close_50_sma - ind.close_200_sma"
+   },
+   "drv.close_vs_sma200_pct": {
+    "id": "drv.close_vs_sma200_pct",
+    "value": 9.714,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "formula": "(snap.close / ind.close_200_sma - 1) * 100",
+    "unit": "%"
+   },
+   "drv.close_vs_sma50_pct": {
+    "id": "drv.close_vs_sma50_pct",
+    "value": 6.7799,
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "formula": "(snap.close / ind.close_50_sma - 1) * 100",
+    "unit": "%"
+   },
+   "drv.rsi_zone": {
+    "id": "drv.rsi_zone",
+    "value": "neutral(30-70)",
+    "source_sha256": "790956f27468b0639bdc4a13b5784fe65671b71f16b6e5c39484d70f9a2c9e47",
+    "source_method": "get_verified_market_snapshot",
+    "fetched_utc": "2026-11-28T20:35:35.754892+00:00",
+    "formula": "ind.rsi thresholds 30/70"
+   },
+   "bar.close": {
+    "id": "bar.close",
+    "value": 2067.8999,
+    "source_sha256": "ae411a6733fbf78833440b6f93d596c02a8af8f3fabcaa2a2b07c5425fdf0967",
+    "source_method": "saved_bars",
+    "fetched_utc": "2026-11-28T19:30:37.836052+00:00",
+    "formula": "last saved close"
+   },
+   "bar.sma_50": {
+    "id": "bar.sma_50",
+    "value": 1936.596,
+    "source_sha256": "ae411a6733fbf78833440b6f93d596c02a8af8f3fabcaa2a2b07c5425fdf0967",
+    "source_method": "saved_bars",
+    "fetched_utc": "2026-11-28T19:30:37.836052+00:00",
+    "formula": "mean of last 50 saved closes"
+   },
+   "bar.sma_200": {
+    "id": "bar.sma_200",
+    "value": 1898.106,
+    "source_sha256": "ae411a6733fbf78833440b6f93d596c02a8af8f3fabcaa2a2b07c5425fdf0967",
+    "source_method": "saved_bars",
+    "fetched_utc": "2026-11-28T19:30:37.836052+00:00",
+    "formula": "mean of last 200 saved closes"
+   },
+   "bar.rsi_14": {
+    "id": "bar.rsi_14",
+    "value": 53.314,
+    "source_sha256": "ae411a6733fbf78833440b6f93d596c02a8af8f3fabcaa2a2b07c5425fdf0967",
+    "source_method": "saved_bars",
+    "fetched_utc": "2026-11-28T19:30:37.836052+00:00",
+    "formula": "v1.indicators.rsi_wilder(saved closes, 14)"
+   }
+  },
+  "missing": {
+   "fundamentals": "vendor withheld point-in-time fundamentals (supervisor outcome UNAVAILABLE)",
+   "news": "no article with publisher and link",
+   "get_macro_indicators": "not provided in V1",
+   "get_prediction_markets": "not provided in V1",
+   "social_sentiment": "no feed"
+  },
+  "sha256": "dae08f5f6efd597fa8154ac7d5c4897b15d5b13022642dac48915000095add16"
+ },
+ "lineage": {
+  "bridge": "stance_bridge@v1",
+  "research_id": "daily-2026-11-27:BHARTIARTL.NS",
+  "rating": "Underweight",
+  "pack_sha256": "dae08f5f6efd597fa8154ac7d5c4897b15d5b13022642dac48915000095add16",
+  "model_output": {
+   "stance": "bullish_trend",
+   "refs": [
+    {
+     "section": "market_report",
+     "quote": "BHARTIARTL.NS is in a structurally bullish medium-term uptrend experiencing a healthy near-term correction"
+    },
+    {
+     "section": "market_report",
+     "quote": "Price > 50 SMA > 200 SMA (classic uptrend stack)"
+    },
+    {
+     "section": "final_trade_decision",
+     "quote": "the uptrend stack (price > 50 SMA > 200 SMA) remains intact with the 50 SMA rising ~2.7 pts/day"
+    }
+   ],
+   "assertions": [
+    {
+     "field": "bar.sma_50",
+     "op": ">",
+     "other": "bar.sma_200"
+    },
+    {
+     "field": "bar.close",
+     "op": ">",
+     "other": "bar.sma_200"
+    }
+   ],
+   "note": "Report confirms medium-term uptrend with price above both SMAs; near-term pullback but structure intact."
+  },
+  "decision": null,
+  "reasons": [
+   "report rating Underweight conflicts with long stance bullish_trend"
+  ],
+  "pack_missing": {
+   "fundamentals": "vendor withheld point-in-time fundamentals (supervisor outcome UNAVAILABLE)",
+   "news": "no article with publisher and link",
+   "get_macro_indicators": "not provided in V1",
+   "get_prediction_markets": "not provided in V1",
+   "social_sentiment": "no feed"
+  },
+  "report_path": "replay_inputs/research/BHARTIARTL.NS/research_BHARTIARTL.NS_2026-11-27.json",
+  "limits": "verbatim quote + true assertions do not prove the conclusion follows; no semantic validation claimed"
+ }
+}

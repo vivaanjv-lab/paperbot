@@ -1,0 +1,92 @@
+{
+ "BHARTIARTL.NS": {
+  "legacy_recorded_evidence_states(original, unchanged)": {
+   "fundamentals_report": "AVAILABLE",
+   "news_report": "AVAILABLE",
+   "sentiment_report": "AVAILABLE"
+  },
+  "source_availability(recorded outcomes)": {
+   "market": "OK",
+   "news": "UNAVAILABLE",
+   "fundamentals": "UNAVAILABLE",
+   "social_sentiment": "UNAVAILABLE"
+  },
+  "corrected_authoritative_states(new code)": {
+   "fundamentals_report": "UNAVAILABLE",
+   "news_report": "UNAVAILABLE",
+   "sentiment_report": "UNAVAILABLE"
+  }
+ },
+ "BSE.NS": {
+  "legacy_recorded_evidence_states(original, unchanged)": {
+   "fundamentals_report": "AVAILABLE",
+   "news_report": "AVAILABLE",
+   "sentiment_report": "AVAILABLE"
+  },
+  "source_availability(recorded outcomes)": {
+   "market": "OK",
+   "news": "UNAVAILABLE",
+   "fundamentals": "UNAVAILABLE",
+   "social_sentiment": "UNAVAILABLE"
+  },
+  "corrected_authoritative_states(new code)": {
+   "fundamentals_report": "UNAVAILABLE",
+   "news_report": "UNAVAILABLE",
+   "sentiment_report": "UNAVAILABLE"
+  }
+ },
+ "ETERNAL.NS": {
+  "legacy_recorded_evidence_states(original, unchanged)": {
+   "fundamentals_report": "AVAILABLE",
+   "news_report": "AVAILABLE",
+   "sentiment_report": "AVAILABLE"
+  },
+  "source_availability(recorded outcomes)": {
+   "market": "OK",
+   "news": "UNAVAILABLE",
+   "fundamentals": "UNAVAILABLE",
+   "social_sentiment": "UNAVAILABLE"
+  },
+  "corrected_authoritative_states(new code)": {
+   "fundamentals_report": "UNAVAILABLE",
+   "news_report": "UNAVAILABLE",
+   "sentiment_report": "UNAVAILABLE"
+  }
+ },
+ "ICICIBANK.NS": {
+  "legacy_recorded_evidence_states(original, unchanged)": {
+   "fundamentals_report": "AVAILABLE",
+   "news_report": "AVAILABLE",
+   "sentiment_report": "AVAILABLE"
+  },
+  "source_availability(recorded outcomes)": {
+   "market": "OK",
+   "news": "UNAVAILABLE",
+   "fundamentals": "UNAVAILABLE",
+   "social_sentiment": "UNAVAILABLE"
+  },
+  "corrected_authoritative_states(new code)": {
+   "fundamentals_report": "UNAVAILABLE",
+   "news_report": "UNAVAILABLE",
+   "sentiment_report": "UNAVAILABLE"
+  }
+ },
+ "KOTAKBANK.NS": {
+  "legacy_recorded_evidence_states(original, unchanged)": {
+   "fundamentals_report": "AVAILABLE",
+   "news_report": "AVAILABLE",
+   "sentiment_report": "AVAILABLE"
+  },
+  "source_availability(recorded outcomes)": {
+   "market": "OK",
+   "news": "UNAVAILABLE",
+   "fundamentals": "UNAVAILABLE",
+   "social_sentiment": "UNAVAILABLE"
+  },
+  "corrected_authoritative_states(new code)": {
+   "fundamentals_report": "UNAVAILABLE",
+   "news_report": "UNAVAILABLE",
+   "sentiment_report": "UNAVAILABLE"
+  }
+ }
+}

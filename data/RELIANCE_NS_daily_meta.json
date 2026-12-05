@@ -1,0 +1,35 @@
+{
+  "source": "Yahoo Finance via yfinance 1.8.0",
+  "ticker": "RELIANCE.NS",
+  "interval": "1d",
+  "auto_adjust": false,
+  "requested_start": "2019-01-01",
+  "requested_end_exclusive": "2026-11-28",
+  "first_bar": "2019-01-01",
+  "last_bar": "2026-11-27",
+  "rows": 1953,
+  "retrieval_started_utc": "2026-11-28T11:00:17.651144+00:00",
+  "retrieval_finished_utc": "2026-11-28T11:00:17.959712+00:00",
+  "adjustment_treatment": "Open/High/Low/Close are as returned with auto_adjust=False (Yahoo history is split-adjusted; NOT dividend-adjusted). 'Adj Close' is separately dividend-adjusted and is not used for execution.",
+  "splits_in_range": {
+    "2024-10-28": 2.0
+  },
+  "dividend_events_in_range": 8,
+  "adj_close_to_close_ratio_first_last": [
+    0.9682193082403455,
+    1.0
+  ],
+  "validation": {
+    "duplicate_dates": 0,
+    "monotonic_increasing": true,
+    "nan_cells_core": 0,
+    "nonpositive_prices": 0,
+    "ohlc_inconsistent_rows": 0,
+    "zero_volume_rows": 2,
+    "weekdays_without_bar": 114,
+    "max_gap_calendar_days": 5,
+    "gaps_over_5_days": {},
+    "ok": true
+  },
+  "caveats": "Personal research prototype. Yahoo data is not approved for commercial redistribution, is not point-in-time, and may be revised."
+}

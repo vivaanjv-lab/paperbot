@@ -1,0 +1,8 @@
+{
+ "as_of": "2026-11-27",
+ "manifest_sha256": "dbddfdf98659eca2aa1f0a241880b1dd00942fd87e177008d28abe23eb08c9b8",
+ "mode": "prospective",
+ "model": "REPLAY",
+ "policy_sha256": "d8e8f3c190854c5ab0ddf3faad50cf184f9a6aabf60b2c12c35c1e20c61501d9",
+ "prompt": "ta+sandbox-v1"
+}

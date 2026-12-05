@@ -1,0 +1,5 @@
+{"max_positions": 10, "max_per_stock_pct": 10, "max_total_exposure_pct": 80, "max_sector_pct": 30, "cash_reserve_pct": 20,
+ "max_drawdown_halt_pct": 10, "stale_price_max_sessions": 1, "fee_pct_per_side": 0.1, "slippage_pct_per_side": 0.1, "gap_buffer_pct": 0.5,
+ "authorized_strategy_versions": ["sma_crossover@v1", "rsi_mean_reversion@v1"],
+ "approved_by_user_at": "2026-11-28T22:59:06+05:30 user reply wamid.HBgMOTE3OTAwMDE5MjI3FQIAEhgWM0VCMDQzREY4Q0Y5N0IwOEFBN0U0NwA= to proposal wamid.HBgMOTE3OTAwMDE5MjI3FQIAERgSQkZDMDlFN0NFOTNCQUVFMThCAA==",
+ "virtual_capital_inr": 1000000, "supplement": "NSE bhavcopy for 2026-02-01 and 2026-11-08 only, reconciled, no overwrite; TECHM/TRENT stay INVALID"}
